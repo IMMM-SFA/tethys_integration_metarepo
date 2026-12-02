@@ -2,5 +2,6 @@
 .pixi/*
 !.pixi/config.toml
 
-# local plot output
-figures/
+# local plot output (track the sensitivity figure referenced by SENSITIVITY.md)
+figures/*
+!figures/val6-multisector-sensitivity.png

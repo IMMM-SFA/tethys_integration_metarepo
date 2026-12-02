@@ -23,7 +23,7 @@ docs/*.html
 validation/tethys-prev-version-compare.pdf
 
 # figures/ dir at repo root is a scratch output area
-figures/
+/figures/
 
 # large WRF forcing inputs -- track externally (DVC / git-annex / /Volumes archive)
 scripts/0_preprocessing/gsi_nersc/inputs/wrf_variables_tethys_demand_2020.nc
