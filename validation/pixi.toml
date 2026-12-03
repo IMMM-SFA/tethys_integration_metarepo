@@ -6,13 +6,14 @@ platforms = ["osx-arm64"]
 version = "0.1.0"
 
 [tasks]
-postprocess-tethys = "python 1-postprocess-tethys.py"
+postprocess-tethys = "python 1a-postprocess-tethys.py"
 process-usgs = "Rscript 2a-process-usgs-data.R"
 combine-usgs-tethys = "Rscript 3-combine-usgs-tethys.R"
 compare-huc = "Rscript 4a-compare-tethys-usgs.R"
 compare-huc12 = "Rscript 4b-compare-tethys-usgs-huc12.R"
 demand-sector-by-grid-cell = "python 5a-demand-sector-by-grid-cell.py"
 paper-figures = "Rscript 5b-paper-figures.R"
+sensitivity = "python 8-multisector-sensitivity.py"
 
 [dependencies]
 xarray = ">=2026.4.0,<2027"

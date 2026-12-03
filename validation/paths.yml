@@ -8,8 +8,13 @@
 
 # Tethys output roots — per-scenario subdirs with *_{withdrawals,
 # consumption}.nc per sector and gridded_runoff_shares.nc.
-tethys_output_canonical: /Volumes/data/tethys/output_adjusted_usgs_method2  # post-adjust; used by 5a/5d/6
-tethys_output_raw: /Volumes/data/tethys/output_adjusted_usgs_method2        # pre-adjust; used by 1a/1c/5b
+#
+# Both keys currently resolve to the SAME post-adjust tree. Every validation
+# figure and Table 2 metric in the paper was computed that way, so changing
+# either one changes published numbers. Pre-adjust output is at
+# /Volumes/data/tethys/output if a raw comparison is ever wanted.
+tethys_output_canonical: /Volumes/data/tethys/output_adjusted_usgs_method2  # used by 5b/6
+tethys_output_raw: /Volumes/data/tethys/output_adjusted_usgs_method2        # used by 1a/1c/5a
 
 # Per-HUC pre-aggregated Tethys CSVs (4b). Keys: sector, demand_type, huc_level.
 tethys_validation_csv_pattern: data/tethys_{sector}_{demand_type}_huc{huc_level}.csv
@@ -28,9 +33,12 @@ huc4_shapefile:  /Volumes/data/shapefiles/HUC4/HUC4.shp
 huc6_shapefile:  ../data/shapefiles/HUC6/HUC6.shp
 huc8_shapefile:  /Volumes/data/shapefiles/HUC8/HUC8.shp
 huc12_shapefile: /Volumes/data/shapefiles/HUC12/HUC12.shp
+state_shapefile: /Volumes/data/shapefiles/cb_2015_us_state_20m/cb_2015_us_state_20m.shp
 
 # Working directories (relative to validation/)
 data_dir: data
 figures_dir: figures
 paper_figures_dir: ../paper/figures
 main_data_dir: ../data
+reference_data_dir: ../scripts/3_config/reference_data
+raw_runoff_shares_hist: ../scripts/2_postprocess/adjust_runoff_shares/gridded_runoff_shares_hist.nc
